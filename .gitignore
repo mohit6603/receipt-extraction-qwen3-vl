@@ -1,0 +1,40 @@
+# ------------------------------------------------------------------
+# What is NOT uploaded to GitHub, and why
+# ------------------------------------------------------------------
+
+# Python environment and caches (recreated by: pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Receipt images and labels (970 receipts, about 550 MB).
+# Too large for git, and the dataset's terms of use are not confirmed (see README, "Dataset").
+# Only one sample receipt is shared, in examples/.
+train/
+test/
+new_receipts/
+
+# Files the scripts generate on your machine:
+#   finetune/       fine-tuning data, rebuilt by src/make_finetune_data.py
+#   outputs/        one model answer per image, written by src/run_model.py
+#   results_check/  re-scoring folder used in the replication steps
+finetune/
+outputs/
+results_check/
+
+# Model weights, fine-tuned adapters and training checkpoints (epoch1/, epoch2/, last/).
+# Each is far over GitHub's 100 MB file limit (see README, "Setup").
+# Only the download script, the training log and the training settings are kept.
+models/*
+!models/download_retry.sh
+!models/lora_v1/
+models/lora_v1/*
+!models/lora_v1/train_log.csv
+!models/lora_v1/train_config.json
+*.safetensors
+*.zip
+*.log
+
+# Local working notes
+PROMPT_*.md

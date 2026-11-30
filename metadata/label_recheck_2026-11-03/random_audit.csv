@@ -1,0 +1,29 @@
+receipt,verdict,note
+receipt21,ok,all fields match
+receipt37,ok,all fields match
+receipt48,ok,all fields match
+receipt62,ok,"all fields match. NOTE: image prints a loyalty card number"
+receipt67,ok,"all fields match (GST No. printed blank -> null)"
+receipt75,ok,"all fields match; unit price 5.6600 is the printed pre-GST price"
+receipt79,ok,all fields match
+receipt99,ok,all fields match
+receipt110,ok,all 10 items and totals match
+receipt116,ok,all fields match
+receipt127,ok,all fields match
+receipt133,error,"item 7 S/N -> S/NT (letter dropped); rest matches"
+receipt137,ok,all fields match
+receipt139,ok,all fields match
+receipt150,ok,"all fields match (no GST number printed -> null)"
+receipt153,ok,"all fields match; unit price is the GST-inclusive S/Price"
+receipt155,ok,"all fields match; service charge printed as 0.00"
+receipt172,ok,"Domino coupon: grand total 33.00, GST 1.87"
+receipt190,ok,all fields match
+receipt192,error,"printed branch line IOI MALL missing from address (Popular labels inconsistent; harmonised 192/222/660/661)"
+receipt203,ok,"all fields match (MR DIY branch line consistently not in address)"
+receipt205,ok,all fields match
+receipt212,ok,"all fields match (discount row not an item)"
+receipt222,ok,"all other fields match after the branch-line fix. NOTE: image prints a member card number"
+receipt227,ok,"all fields match (card number printed masked)"
+receipt250,ok,"all fields match; printed TOTAL kept when no rounded-total line (first-pass rule)"
+receipt264,ok,all fields match
+receipt268,ok,"all fields match. PRIVACY: image prints a private customer name, home address and mobile number (BILL TO block)"

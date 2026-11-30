@@ -1,0 +1,6 @@
+Extract the information from this receipt as one JSON object with the keys company, date, address, tax_number, line_items, total, tax_amount, service_charge.
+Rules for Indian receipts:
+- company: the business name only. Area, city and PIN code lines printed under it belong in address, not in company.
+- tax_number: the GSTIN printed on this receipt, 15 characters in this pattern: 2 digits, 5 letters, 4 digits, 1 letter, 1 digit or letter, the letter Z, 1 digit or letter. Copy it exactly from this receipt. If you cannot read all 15 characters, use null. Never write a shorter number and never write a number that is not printed on this receipt.
+- tax_amount: if the tax is split into several lines (for example CGST and SGST), add them all up: CGST 2.50 and SGST 2.50 give "5.00". If a "Total Tax" line is printed, use it.
+- line_items: if an item name continues on the next line, join the pieces into one name, even when a word is split (for example "Paneer Butter M" + "asala" gives "Paneer Butter Masala"). Keep a number at the start of the name (for example "2 Puri") when the quantity has its own column.

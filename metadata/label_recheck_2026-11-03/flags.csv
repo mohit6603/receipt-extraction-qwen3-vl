@@ -1,0 +1,300 @@
+receipt,field,check,severity,detail
+receipt9,address,same_shop_spelling,high,'NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81760 JOHOR BAHRU' vs 'NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU' on 2 other receipts with GST 000800589824
+receipt23,line_items[0],item_math,high,"CBE BADGE CLIP 100PCS: 1 x 26.42 = 26.42, amount is 24.00"
+receipt27,address,same_shop_spelling,high,"'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1076-IJOK' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt30,address,reading_differs,high,"fine-tuned model (dev100): '3RD FLR, AEON TAMAN MALURI SD JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR'"
+receipt30,date,reading_differs,high,fine-tuned model (dev100): 06/03/2016
+receipt30,line_items,reading_differs,high,fine-tuned model (dev100): 1 items vs 1 in label; not matching: ['AMBROSIAL GREEK']
+receipt30,tax_number,reading_differs,high,fine-tuned model (dev100): 002017594688
+receipt43,address,same_shop_spelling,high,"'12, JALAN TAMPOI 7/4,KAWASAN PARINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR' vs '12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR' on 50 other receipts with GST 000656195584"
+receipt46,line_items,reading_differs,high,"fine-tuned model (dev100): 2 items vs 2 in label; not matching: ['DPT.05', 'DPT.04']"
+receipt53,tax_number,reading_differs,high,zero-shot model: 000433614849
+receipt55,tax_number,reading_differs,high,fine-tuned model (dev100): 000656195684
+receipt69,address,reading_differs,high,"fine-tuned model (dev100): 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1317 TRILLIUM 5B BESI'"
+receipt76,tax_number,reading_differs,high,zero-shot model: 000306700283
+receipt92,address,same_shop_spelling,high,"'3 FLOOR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR' vs '3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR' on 15 other receipts with GST 002017394688"
+receipt131,line_items[0],item_math,high,"BMS MILK THISTLE: 1 x 111.30 = 111.30, amount is 72.35"
+receipt145,line_items,reading_differs,high,"fine-tuned model (dev100): 5 items vs 5 in label; not matching: ['MILO DINO (I) E', ""N'LEMAK+FC E"", 'SPRG NDL+SU+CR E', 'HALF BL EGG E']"
+receipt152,address,same_shop_spelling,high,"'NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA KSL CITY' vs 'NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA' on 4 other receipts with GST 001492992000"
+receipt152,line_items,reading_differs,high,fine-tuned model (dev100): 2 items vs 2 in label; not matching: ['PB F/ RING FILE W/CLI']
+receipt161,address,same_shop_spelling,high,"'LOT P. T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1181-TMN SRI SINAR' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt174,address,same_shop_spelling,high,"'NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA AMPANG POINT CENTRE' vs 'NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA' on 4 other receipts with GST 001492992000"
+receipt182,date,reading_differs,high,fine-tuned model (dev100): 03/03/2018
+receipt199,line_items,reading_differs,high,fine-tuned model (dev100): 3 items vs 3 in label; not matching: ['PVC MAN SLIPPER 969 (BK)']
+receipt210,tax_number,reading_differs,high,zero-shot model: 0010114990C8
+receipt213,line_items,reading_differs,high,fine-tuned model (dev100): 1 items vs 1 in label; not matching: ['ROYAL GOLD LUXURIOUS KITCHEN TOWEL 6R*60']
+receipt228,tax_number,reading_differs,high,zero-shot model: 002121732098
+receipt230,line_items,reading_differs,high,fine-tuned model (dev100): 7 items vs 7 in label; not matching: ['CANDLE EB001050#']
+receipt248,tax_number,reading_differs,high,zero-shot model: 001943532736
+receipt257,address,same_shop_spelling,high,"'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1313-SUBANG BESTARI' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt259,line_items[0],item_math,high,"PIL CHI-KIT TECK AUN (12'S): 1 x 15.80 = 15.80, amount is 14.22"
+receipt260,address,same_shop_spelling,high,"'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1032-SUBANG PERDANA' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt262,line_items[4],item_math,high,"KUAT HARIMAU BLEACH LEMON TP 2X900ML: 2 x 5.51 = 11.02, amount is 7.96"
+receipt265,tax_amount,reading_differs,high,fine-tuned model (dev100): 2.00
+receipt276,company,reading_differs,high,fine-tuned model (dev100): 'WORF CATERING'
+receipt300,line_items,reading_differs,high,fine-tuned model (dev100): 6 items vs 6 in label; not matching: ['LINDT DT125']
+receipt309,line_items,reading_differs,high,"fine-tuned model (dev100): 16 items vs 16 in label; not matching: ['CHEK HUP 2IN1', 'EGG KANI MAYO S']"
+receipt309,tax_amount,reading_differs,high,fine-tuned model (dev100): 0.02
+receipt312,line_items[0],item_math,high,"SAJI MINYAK MASAK - 5KG(Z) (BTL): 1 x 22.90 = 22.90, amount is 19.99"
+receipt316,company,reading_differs,high,fine-tuned model (dev100): 'GH DISTRIBUTOR & MARKETING SDN BHD'
+receipt318,tax_number,reading_differs,high,zero-shot model: 000232065280
+receipt319,address,same_shop_spelling,high,"'16A, JALAN ASTAKA U8/83, BUKIT JELUTONG 40150 SHAH ALAM, SELANGOR D.E.' vs 'NO 16A, JALAN ASTAKA U8/83, BUKIT JELUTONG, 40150 SHAH ALAM, SELANGOR, D.E.' on 2 other receipts with GST 000468594688"
+receipt326,address,reading_differs,high,"fine-tuned model (dev100): 'LOT 3, JALAN PETALABUR 23/1, 40300 SHAH ALAM, SELANGOR.'"
+receipt341,total,reading_differs,high,fine-tuned model (dev100): 51.78
+receipt378,address,same_shop_spelling,high,"'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1320-TMN BATU' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt381,line_items[4],item_math,high,"VITAMORE EPO 1000MG: 2 x 68.00 = 136.00, amount is 108.00"
+receipt381,line_items[5],item_math,high,"NOVA ROSELLE &F VIT: 1 x 28.60 = 28.60, amount is 25.70"
+receipt402,line_items[1],item_math,high,"SIEW PAK CHOY +/- IKAT: 2 x 0.94 = 1.88, amount is 3.78"
+receipt410,address,reading_differs,high,"fine-tuned model (dev100): 'LOT 204 & 205, JALAN BATU 12 1/4, KG. DUSUN NAM CING, 43100 HULU LANGAT, SELANGOR DARUL EHSAN.'"
+receipt410,line_items,reading_differs,high,"fine-tuned model (dev100): 3 items vs 3 in label; not matching: ['COLEX BLACK BASIC', 'COLEX BLACK BASIC', 'BLACK RAIN SHOE 41*(08) RAIN S']"
+receipt420,line_items,reading_differs,high,"fine-tuned model (dev100): 5 items vs 5 in label; not matching: ['JT5501 - CHOPSTICK HOLDER 72/1', '771-2 MULTI PURPOSE FOOD TONGS', 'LS301 SCALESCRAPER -LARGE']"
+receipt450,address,same_shop_spelling,high,"'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1299-SUBANG PERMAI' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt457,tax_number,reading_differs,high,zero-shot model: 000070721264
+receipt459,line_items,reading_differs,high,"fine-tuned model (dev100): 7 items vs 7 in label; not matching: ['SPICY T/S SPAGHETTI', 'SIRLOIN STEAK', 'GRILLED MARINATED']"
+receipt488,line_items,reading_differs,high,fine-tuned model (dev100): 3 items vs 3 in label; not matching: ['PRO ADHESIVE LABEL (WHITE) 2585']
+receipt525,line_items,reading_differs,high,"fine-tuned model (dev100): 5 items vs 5 in label; not matching: ['KING OYSTER MUSHROOM -UNIT 杏鲍菇 -UNIT', 'WHOLE CHICKEN 肉鸡']"
+receipt535,tax_number,reading_differs,high,zero-shot model: 001559258048
+receipt538,tax_number,reading_differs,high,zero-shot model: 001707421698
+receipt539,line_items,reading_differs,high,"fine-tuned model (dev100): 6 items vs 6 in label; not matching: ['TOFFEE DANISH', 'EGG TART']"
+receipt630,line_items[2],item_math,high,"1METER TRACK-BK: 1 x 16.99 = 16.99, amount is 16.79"
+receipt631,address,same_shop_spelling,high,"'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1413-SETIA ALAM 2' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt631,line_items,reading_differs,high,"fine-tuned model (dev100): 5 items vs 5 in label; not matching: ['MILO 2KG', 'JOHNSONS PH5.5 2IN1 BO']"
+receipt635,line_items[0],item_math,high,"DOUBLE SIDE FOAM TAPE 18MM: 1 x 3.96 = 3.96, amount is 3.80"
+receipt635,line_items[1],item_math,high,"CAMIS SQ BOOK 200: 5 x 2.74 = 13.70, amount is 13.00"
+receipt635,line_items[2],item_math,high,"EAGLE F4 200 FOOLSCAP BOOK: 1 x 5.47 = 5.47, amount is 5.20"
+receipt635,line_items[3],item_math,high,"EAGLE F4 120 NUMBERING FOOLSCAP BOOK: 1 x 3.96 = 3.96, amount is 3.80"
+receipt636,line_items[0],item_math,high,"ARTLINE 70: 48 x 2.70 = 129.60, amount is 120.00"
+receipt638,tax_number,reading_differs,high,fine-tuned model (dev100): 002617808384
+receipt642,tax_number,reading_differs,high,zero-shot model: 00015051616
+receipt648,tax_number,reading_differs,high,fine-tuned model (dev100): 000658195584
+receipt669,address,reading_differs,high,"fine-tuned model (dev100): 'NO. 42, JALAN PBS 14/11, TAMAN PERINDUSTRIAN BUKIT SERDANG, 43300 SERI KEMBANGAN, SELANDOR'"
+receipt682,line_items,reading_differs,high,"fine-tuned model (dev100): 6 items vs 6 in label; not matching: ['LED 11 SIGNAL', 'KZ SIGNAL CONDENSOR (KOZI) 12V (MODEL:SC1201)(MT)', 'YAMLUBE (SEMI) MOTOR OIL', 'OIL FILTER LC135']"
+receipt694,line_items,reading_differs,high,"fine-tuned model (dev100): 2 items vs 2 in label; not matching: [""10'2 X 2"", ""18'2 X 3""]"
+receipt696,line_items[0],item_math,high,"CRE ASTAR LAMINATING FILM A4 100STS: 1 x 42.16 = 42.16, amount is 42.40"
+receipt708,address,same_shop_spelling,high,"'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1330-JLN KENANGA' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt750,address,same_shop_spelling,high,"'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1313-SUBANG BESTARI' vs 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA' on 3 other receipts with GST 000181747712"
+receipt768,line_items,reading_differs,high,"fine-tuned model (dev100): 3 items vs 3 in label; not matching: ['TALAFIA - JIU PAI STEAM (M)', 'WATER / TEA']"
+receipt794,address,reading_differs,high,"fine-tuned model (dev100): '150B, JALAN TUCIM,KG BARU SUBANG 40150 SHAH ALAM, SELANGOR DARUL EHSAN, MALAYSIA.'"
+receipt794,tax_number,reading_differs,high,zero-shot model: G01532760064
+receipt801,line_items,reading_differs,high,fine-tuned model (dev100): 1 items vs 1 in label; not matching: ['PPF P6']
+receipt807,line_items[0],item_math,high,"HEY SONG JAPAN GREEN TEA 580ML: 24 x 4.30 = 103.20, amount is 96.00"
+receipt820,line_items,reading_differs,high,fine-tuned model (dev100): 6 items vs 6 in label; not matching: ['WF-F.EGG.V']
+receipt824,total,total_not_positive,high,-6.42
+receipt851,line_items[0],item_math,high,"30CM-(FOOK)CNY: 1 x 4.90 = 4.90, amount is 2.45"
+receipt851,line_items[1],item_math,high,"40CM-(FOOK)CNY: 1 x 5.90 = 5.90, amount is 2.95"
+receipt866,tax_number,reading_differs,high,zero-shot model: 002006163434
+receipt875,line_items[0],item_math,high,"HH MILTON NYLON BASKET-HMT143188: 1 x 29.00 = 29.00, amount is 23.20"
+receipt878,line_items[0],item_math,high,"HH MILTON NYLON BASKET-HMT143194: 1 x 14.00 = 14.00, amount is 8.82"
+receipt886,tax_number,reading_differs,high,zero-shot model: 000384106456
+receipt888,tax_number,reading_differs,high,zero-shot model: 000784498088
+receipt888,tax_number,reading_differs,high,fine-tuned model (dev100): 000784498088
+receipt913,line_items,reading_differs,high,fine-tuned model (dev100): 4 items vs 4 in label; not matching: ['CHEESEBURGER']
+receipt933,line_items,reading_differs,high,fine-tuned model (dev100): 2 items vs 2 in label; not matching: ['SET C RM49.90']
+receipt933,service_charge,reading_differs,high,fine-tuned model (dev100): None
+receipt936,tax_number,reading_differs,high,zero-shot model: 001559268048
+receipt6,address,reading_spelling,medium,"zero-shot model: 'No.284, JALAN HARMONI 3/2, TAMAN DESA HARMONI. 81100 JOHOR BAHRU,JOHOR'"
+receipt6,date,date_year,medium,09/01/2019 is in 2019
+receipt9,total,reading_differs,medium,zero-shot model: 106.10
+receipt11,tax_amount,reading_differs,medium,zero-shot model: 13.30
+receipt14,address,reading_spelling,medium,zero-shot model: 'NO.2-1-1 JALAN SETIA PRIMA 0 U 13/0 SETIA ALAM 40170 SHAH ALAM SELANGOR'
+receipt24,total,reading_differs,medium,zero-shot model: 16.98
+receipt30,date,reading_differs,medium,zero-shot model: 06/03/2016
+receipt38,address,reading_spelling,medium,"zero-shot model: 'Avtivo Plaza,Lot B-F-11, Block B No1,Jalan PJU 9/1,D'sara Avenue Bandar Sri D'sara, 52000 KL'"
+receipt43,address,reading_spelling,medium,"zero-shot model: '12, Jalan Tampol 7/4,Kawasan Perindustrian Tampol,81200 Johor Bahru,Johor'"
+receipt51,date,reading_differs,medium,zero-shot model: 23/03/2019
+receipt53,address,reading_spelling,medium,"zero-shot model: '18,JALAN PERMAS 10/7 BANDAR BARU PERMAS JAYA, MASA1,JOHOR'"
+receipt53,date,reading_differs,medium,zero-shot model: 20/03/2014
+receipt57,tax_amount,reading_differs,medium,zero-shot model: 0.40
+receipt69,address,reading_spelling,medium,"zero-shot model: 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1317 TRILLIUM 5B BESI'"
+receipt80,line_items[0],item_rule,medium,"code, @ price or unit code in description: BATTERY LR03-4B AAA 4 PCS"
+receipt111,tax_amount,reading_differs,medium,zero-shot model: 23
+receipt131,address,reading_spelling,medium,"zero-shot model: '23, Jln Burung Jentayu, Tmn Bukit Maluri, Kepong, 52100 KL.'"
+receipt146,address,reading_spelling,medium,"zero-shot model: '1-1&2 GROUND FLOOR, JLN TEMENGGUNG 13/9, 43200 CHERAS SELANGOR.'"
+receipt148,address,reading_spelling,medium,"zero-shot model: '19 & 19A , JALAN MERANTI 2A , SEKSYEI BANDAR BARU BATANG KALI, 44300'"
+receipt152,tax_amount,reading_differs,medium,zero-shot model: 0.63
+receipt180,address,reading_spelling,medium,"zero-shot model: 'Lot 1626, Mukim Kampung Laut Tumpat 16200 Palembang, Kelantan'"
+receipt180,company,reading_spelling,medium,zero-shot model: 'BHPetrol Palembang'
+receipt181,tax_amount,reading_differs,medium,zero-shot model: 3.81
+receipt182,date,reading_differs,medium,zero-shot model: 03/03/2018
+receipt184,tax_amount,reading_differs,medium,zero-shot model: 7.45
+receipt193,total,reading_differs,medium,zero-shot model: 83.93
+receipt196,total,reading_differs,medium,zero-shot model: 42.47
+receipt228,address,reading_spelling,medium,"zero-shot model: 'Unit G-6B, Ground Floor, Wisma UDA II, No 21, Jalan Pinang, 50450 Kuala Lumpur, Malaysia'"
+receipt230,date,reading_differs,medium,zero-shot model: 15-03-13
+receipt233,tax_amount,reading_differs,medium,zero-shot model: 8.34
+receipt237,address,reading_spelling,medium,"zero-shot model: 'Pti1720 Sek U9, Shah Alam'"
+receipt238,company,reading_spelling,medium,zero-shot model: 'TANJONGMAS BOOKCENTRE (PI) SDN BHD'
+receipt245,address,reading_spelling,medium,"zero-shot model: 'LOT 1504, RATU 8 1/2, JALAN KLANG LAMA, 46000 PETALING JAYA, SELANGOR.'"
+receipt248,tax_amount,reading_differs,medium,zero-shot model: 5.69
+receipt252,tax_amount,reading_differs,medium,zero-shot model: 35.00
+receipt257,address,reading_spelling,medium,"zero-shot model: 'LOT P.T. 2811, JALAN ANGSA, TAHAN BERKELEY 41150 KLANG, SELANGOR 1313-SUBANG BESTARI'"
+receipt260,address,reading_spelling,medium,"zero-shot model: 'LOT P.T. 2911, JALAN ANESA, TAKAN BERKELEY 41150 KLANG, SELANGOR 1032-SUBANG PERDANA'"
+receipt294,total,reading_differs,medium,zero-shot model: 21.70
+receipt295,total,reading_differs,medium,zero-shot model: 21.60
+receipt298,total,reading_differs,medium,zero-shot model: 1.65
+receipt299,total,reading_differs,medium,zero-shot model: 9.62
+receipt302,total,reading_differs,medium,zero-shot model: 57.00
+receipt305,total,reading_differs,medium,zero-shot model: 46.25
+receipt309,total,reading_differs,medium,zero-shot model: 119.77
+receipt313,address,reading_spelling,medium,"zero-shot model: 'Jln Puteri 1/6, Bandar Puteri, 47100 Puchong, Selangor'"
+receipt318,date,reading_differs,medium,zero-shot model: 04-05-2013
+receipt341,total,reading_differs,medium,zero-shot model: 51.78
+receipt351,tax_amount,tax_too_large,medium,tax 0.88 is 14.9% of total 5.90
+receipt379,address,reading_spelling,medium,"zero-shot model: '2nd Floor, Warna Cosway, Jalan Raja Chulan, 50200 Kuala Lumpur, Malaysia.'"
+receipt379,total,reading_differs,medium,zero-shot model: 105.57
+receipt396,address,reading_spelling,medium,"zero-shot model: 'LOT P.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1174-PERNATA MAGNA'"
+receipt410,address,reading_spelling,medium,"zero-shot model: 'LOT 204 & 205, JALAN BATU 12 1/4, KG. DUSUN NANLING, 43100 HULU LANGAT, SELANGOR DARUL EHSAN.'"
+receipt418,address,reading_spelling,medium,zero-shot model: 'No 15 Jalan Bandar Kawang 10 Bandar Baru Kawang'
+receipt419,address,reading_spelling,medium,zero-shot model: 'No 15 Jalan Bandar Kawang 10 Bandar Baru Kawang'
+receipt424,line_items[2],item_rule,medium,"code, @ price or unit code in description: 303027 COOK KN"
+receipt425,total,reading_differs,medium,zero-shot model: 449.82
+receipt432,address,reading_spelling,medium,"zero-shot model: 'No. 398&91, Jalan Utama, Taman Mutia Rini, 81300 Skudai, Johor.'"
+receipt432,tax_amount,reading_differs,medium,zero-shot model: 6.68
+receipt432,total,reading_differs,medium,zero-shot model: 15.50
+receipt435,total,reading_differs,medium,zero-shot model: 33.30
+receipt436,line_items[2],same_shop_item_spelling,medium,'ADD VEGETABLE (X)' vs an item written 'addvegetable' (8x) at the same shop
+receipt438,total,reading_differs,medium,zero-shot model: 50.00
+receipt450,address,reading_spelling,medium,"zero-shot model: 'LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1299-SUBANG PERHAI'"
+receipt461,tax_amount,reading_differs,medium,zero-shot model: 1.30
+receipt462,total,items_vs_total,medium,"items add up to 20.90, total 24.40, tax 1.38, service 2.09: +3.50 unexplained"
+receipt468,tax_amount,reading_differs,medium,zero-shot model: 0.19
+receipt511,line_items[1],item_rule,medium,"code, @ price or unit code in description: 9001 BM SEALING TAPE (YELLOW) ???"
+receipt525,address,reading_spelling,medium,"zero-shot model: 'No. 8981, Jalan Utama, Taman Mutia Rini, 81300 Skudai, Johor.'"
+receipt531,line_items,items_missing,medium,line_items is null
+receipt534,date,reading_differs,medium,zero-shot model: 20 Jun 2016
+receipt540,date,reading_differs,medium,zero-shot model: 23/08/18
+receipt579,line_items[0],item_rule,medium,"code, @ price or unit code in description: 2032 'ENERGIZER' BATTERY (PC)"
+receipt582,total,reading_differs,medium,zero-shot model: 2.00
+receipt620,line_items[5],same_shop_item_spelling,medium,'VEGE ITEM (M)' vs an item written 'vegeitem' (3x) at the same shop
+receipt621,date,date_year,medium,15/01/2019 is in 2019
+receipt623,address,reading_spelling,medium,"zero-shot model: 'NO.59, JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81760 JOHOR BAHRU'"
+receipt627,total,reading_differs,medium,zero-shot model: 6.00
+receipt638,total,reading_differs,medium,zero-shot model: 8.40
+receipt642,address,reading_spelling,medium,"zero-shot model: '379, JALAN PERMAS SATU, BANDAR BARU PERNAS JAYA 61750 PLENTONG, JOHOR.'"
+receipt652,line_items[0],item_rule,medium,"code, @ price or unit code in description: DOLE PINEAPPLE PCS"
+receipt663,date,reading_differs,medium,zero-shot model: 20/04/2017
+receipt669,address,reading_spelling,medium,"zero-shot model: 'NO. 42, JALAN PBS 14/11, TAMAN PERINDUSTRIAN BUKIT SERDANG, 43300 SERI KEMBANGAN, SELANDOR'"
+receipt685,date,reading_differs,medium,zero-shot model: 10/1/2017
+receipt708,date,reading_differs,medium,zero-shot model: 26-03-19
+receipt710,address,reading_spelling,medium,"zero-shot model: 'LOT F355/F356/F357, FIRST FLOOR, RAINFOREST, 1 UTAMA SHOPPING CENTRE, LEBUH BANDAR UTAMA, 47800 PETALING JAYA'"
+receipt712,address,reading_spelling,medium,"zero-shot model: 'G-0-1,M.AVENUE NO.1,JLN 1/3BA, SEGAMBU T BAHAGIA,51200,K.LUMPUL'"
+receipt756,date,reading_differs,medium,zero-shot model: 13/01/2014
+receipt768,address,reading_spelling,medium,"zero-shot model: 'NO 2, JALAN BULAN BM U5/BM, SEKSYEN US, 40150 SHAH ALAM, SELANGOR'"
+receipt770,address,reading_spelling,medium,"zero-shot model: 'NO. 20-A1, JALAN SS6/3, KELANA JAYA, 47300 PETALING JAYA SELANGOR D.E.'"
+receipt772,total,reading_differs,medium,zero-shot model: 18.10
+receipt786,tax_amount,reading_differs,medium,zero-shot model: 1.17
+receipt794,address,reading_spelling,medium,"zero-shot model: '150B, Jalan TUC14,Kg Baru Subang 40150 Shah Alam, Selangor Darul Ehsan, Malaysia.'"
+receipt807,address,reading_spelling,medium,zero-shot model: 'No 148/16 Jalan Permas 4/3 Bandar Baru Permas Jay'
+receipt809,address,reading_spelling,medium,"zero-shot model: 'Lot 616, Permas Jaya Jusco'"
+receipt810,date,reading_differs,medium,zero-shot model: 12/03/2018
+receipt810,total,reading_differs,medium,zero-shot model: 23.59
+receipt811,address,reading_spelling,medium,"zero-shot model: 'Lot L610, AEON Taman Universiti Shopping Center, No. 4, Jalan Pendidikan, Taman Universiti 81300 Skudai, Johor'"
+receipt815,address,reading_spelling,medium,"zero-shot model: 'No 16A, Jalan Asaka U8/83 Bukit Jelutong, 40150 Shah Alam, Selangor, D.E.'"
+receipt870,address,reading_spelling,medium,"zero-shot model: 'LOT F.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1237-TMN INDAH PERDANA'"
+receipt870,tax_amount,reading_differs,medium,zero-shot model: 1.60
+receipt871,address,reading_spelling,medium,"zero-shot model: 'Lot TG007 & 008, 3rd Floor, SG. Wang Plaza'"
+receipt871,date,reading_differs,medium,zero-shot model: 7/6/2018
+receipt874,address,reading_spelling,medium,"zero-shot model: 'LOT P.T. 33198, BATU 4 JALAN KAPAR, NUKIM KAPAR 42100 KLANG, SELANGOR 1181-TMN SRI SINAR'"
+receipt885,address,reading_spelling,medium,"zero-shot model: 'Lot T-015b, Level 3, Mid Valley City, Lingkaran Syed Putra, 59201 Kuala Lumpur Malaysia.'"
+receipt893,tax_amount,reading_differs,medium,zero-shot model: 67.06
+receipt906,date,reading_differs,medium,zero-shot model: 08 May 2018 18:23
+receipt930,company,reading_spelling,medium,zero-shot model: 'SYARIKAT KAM LAI SEONG SDN BHD (Co'
+receipt946,address,reading_spelling,medium,"zero-shot model: 'LOT NO R134,Giant Hypermarket Plentong No3, Jalan Masaai Lama 81750 Masai. Johor Bahru'"
+receipt948,total,items_vs_total,medium,"items add up to 97.40, total 102.40, tax None, service None: +5.00 unexplained"
+receipt964,address,reading_spelling,medium,"zero-shot model: 'KM 4, Jln Ampang, Hulu Langat, 68000 Ampang, Selangor.'"
+receipt2,total,items_vs_total,low,"items add up to 65.90, total 60.30, tax None, service None: -5.60 unexplained"
+receipt5,address,reading_spelling,low,"zero-shot model: '1OT 1251-A & 1051-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR'"
+receipt18,address,reading_spelling,low,zero-shot model: 'LOT 2685 JLN GENTING KLANG 53300 KL'
+receipt36,total,items_vs_total,low,"items add up to 79.60, total 57.80, tax 3.27, service 4.96: -21.80 unexplained"
+receipt51,address,reading_spelling,low,"zero-shot model: 'PAGOH REST AND SERVICE AREA LOT K1, KWS REHAT & RAWAT PAGOH ARAH UTARA, SIMPANG AMPAT PAGOH, LEBUHRAYA UTARA SELATAN., 84600,PAGOH,JOHOR'"
+receipt91,total,items_vs_total,low,"items add up to 84.00, total 83.00, tax 4.70, service None: -1.00 unexplained"
+receipt145,address,reading_spelling,low,"zero-shot model: 'JALAN TEMENGGUNG 23/9 BANDAR MAHKOTA CHERAS 43200 SELANGOR DARUL EHSAN, MALAYSIA'"
+receipt149,total,items_vs_total,low,"items add up to 33.80, total 30.00, tax 1.70, service None: -3.80 unexplained"
+receipt151,total,items_vs_total,low,"items add up to 43.80, total 41.45, tax 2.34, service None: -2.35 unexplained"
+receipt165,company,reading_spelling,low,zero-shot model: 'THE STORE (MALAYSIA) SDN BHD (8199K)'
+receipt172,total,items_vs_total,low,"items add up to 60.60, total 33.00, tax 1.87, service None: -27.60 unexplained"
+receipt174,address,reading_spelling,low,"zero-shot model: 'No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia'"
+receipt186,address,reading_spelling,low,"zero-shot model: 'URBAN IDEA SDN BHD (417940-M), A-G-06, DATARAN GLOMAC, JALAN SS6/5A, PUSAT BANDAR KELANA JAYA, 47301 PETALING JAYA, SELANGOR, Malaysia'"
+receipt193,total,items_vs_total,low,"items add up to 97.85, total 88.95, tax 5.04, service None: -8.90 unexplained"
+receipt212,total,items_vs_total,low,"items add up to 11.60, total 10.45, tax 0.59, service None: -1.15 unexplained"
+receipt222,total,items_vs_total,low,"items add up to 11.00, total 9.90, tax 0.56, service None: -1.10 unexplained"
+receipt227,total,items_vs_total,low,"items add up to 69.90, total 48.95, tax 2.77, service None: -20.95 unexplained"
+receipt250,address,reading_spelling,low,"zero-shot model: 'LOT F21 & 22, CITTA MALL NO 1, JLN PJU 19/4'"
+receipt294,total,items_vs_total,low,"items add up to 25.60, total 3.90, tax 0.22, service None: -21.70 unexplained"
+receipt295,total,items_vs_total,low,"items add up to 21.60, total 12.40, tax 0.70, service None: -9.20 unexplained"
+receipt298,total,items_vs_total,low,"items add up to 2.50, total 1.75, tax 0.10, service None: -0.75 unexplained"
+receipt300,total,items_vs_total,low,"items add up to 114.17, total 98.35, tax 5.57, service None: -15.82 unexplained"
+receipt302,total,items_vs_total,low,"items add up to 57.00, total 39.60, tax 2.24, service None: -17.40 unexplained"
+receipt308,total,items_vs_total,low,"items add up to 15.60, total 7.20, tax 0.41, service None: -8.40 unexplained"
+receipt309,total,items_vs_total,low,"items add up to 126.29, total 122.80, tax 3.01, service None: -3.49 unexplained"
+receipt310,total,items_vs_total,low,"items add up to 40.44, total 38.37, tax 2.17, service None: -2.07 unexplained"
+receipt326,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity -2
+receipt328,line_items[3],item_quantity_not_positive,low,CR-CHOCLT: quantity -8
+receipt328,line_items[4],item_quantity_not_positive,low,TWIG-CHOC: quantity -9
+receipt330,line_items[0],item_quantity_not_positive,low,O.C. WHITE: quantity -5
+receipt331,line_items[2],item_quantity_not_positive,low,O.C JUMBO: quantity 0
+receipt331,line_items[7],item_quantity_not_positive,low,BUN-SBILIS: quantity -10
+receipt337,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity 0
+receipt337,line_items[3],item_quantity_not_positive,low,DELICIA-B/SCOTCH: quantity -1
+receipt337,line_items[5],item_quantity_not_positive,low,BUN-SBILIS: quantity -4
+receipt340,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity -1
+receipt343,line_items[0],item_quantity_not_positive,low,O.C. WHITE: quantity -1
+receipt343,line_items[4],item_quantity_not_positive,low,CR-CHOCLT: quantity 0
+receipt344,line_items[1],item_quantity_not_positive,low,O.C JUMBO: quantity -2
+receipt344,line_items[2],item_quantity_not_positive,low,CR-VANILLA: quantity -5
+receipt350,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity -1
+receipt350,line_items[2],item_quantity_not_positive,low,O.C JUMBO: quantity -3
+receipt351,line_items[0],item_quantity_not_positive,low,O.C. WHITE: quantity -6
+receipt351,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity -1
+receipt354,line_items[7],item_quantity_not_positive,low,BUN-SBILIS: quantity -2
+receipt354,line_items[8],item_quantity_not_positive,low,MUFFIN B&W: quantity -5
+receipt357,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity 0
+receipt359,line_items[4],item_quantity_not_positive,low,CR-CORN: quantity -3
+receipt365,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity -1
+receipt366,line_items[3],item_quantity_not_positive,low,CR-CHOCLT: quantity -3
+receipt366,line_items[4],item_quantity_not_positive,low,CR-CORN: quantity -1
+receipt369,line_items[0],item_quantity_not_positive,low,O.C. WHITE: quantity -1
+receipt369,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity 0
+receipt369,line_items[2],item_quantity_not_positive,low,O.C JUMBO: quantity 0
+receipt369,line_items[3],item_quantity_not_positive,low,DELICIA-B/SCOTCH: quantity -2
+receipt373,line_items[3],item_quantity_not_positive,low,CR-CHOCLT: quantity -5
+receipt384,total,items_vs_total,low,"items add up to 4.40, total 2.56, tax 0.14, service None: -1.84 unexplained"
+receipt416,address,reading_spelling,low,"zero-shot model: 'MPH One Utama Phase 2 Lot S319, 2nd Floor, 1 Utama Shopping Centre, No1, Lebuh Bandar Utama,47800 P.Jaya'"
+receipt419,total,items_vs_total,low,"items add up to 4.80, total 4.50, tax 0.26, service None: -0.30 unexplained"
+receipt424,total,items_vs_total,low,"items add up to 102.94, total 99.90, tax 5.39, service None: -3.04 unexplained"
+receipt425,total,items_vs_total,low,"items add up to 820.90, total 476.80, tax 26.99, service None: -344.10 unexplained"
+receipt438,total,items_vs_total,low,"items add up to 15.60, total 6.70, tax 0.38, service None: -8.90 unexplained"
+receipt529,address,reading_spelling,low,zero-shot model: 'NO.17. JALAN PERMAS 1/7. BANDAR BARU PERMAS JAYA.'
+receipt535,total,items_vs_total,low,"items add up to 15.75, total 14.20, tax 0.00, service None: -1.55 unexplained"
+receipt558,address,reading_spelling,low,"zero-shot model: 'JALAN TEMENGGUNG 23/9 BANDAR MAIKOTA CHERAS 43200 SELANGOR DARUL EHSAN, MALAYSIA'"
+receipt582,company,reading_spelling,low,zero-shot model: 'Sanjung Realiti Sdn. Bhd. (779763-K)'
+receipt586,address,reading_spelling,low,"zero-shot model: 'LOUNGE 2, GROUND FLOOR, OASIS VILLAGE,NO 2, JALAN PJU 1A/7A, OASIS SQUARE,OASIS DAMANSARA,, 47301,PETALING JAYA,SELANGOR'"
+receipt660,total,items_vs_total,low,"items add up to 169.00, total 140.65, tax 4.18, service None: -28.35 unexplained"
+receipt661,total,items_vs_total,low,"items add up to 5.60, total 5.05, tax 0.29, service None: -0.55 unexplained"
+receipt696,total,items_vs_total,low,"items add up to 42.40, total 38.15, tax 2.16, service None: -4.25 unexplained"
+receipt708,address,reading_spelling,low,"zero-shot model: 'LOT P.T. 2811, JALAN ANCSA, TAPAN BERVELEV 41150 KLANG, SELANGOR 1330-JLN KENANGA'"
+receipt752,address,reading_spelling,low,"zero-shot model: 'SAYANG YOU STATION SDN BHD LOT G18 & G19, JLN 8/27A WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR'"
+receipt757,total,items_vs_total,low,"items add up to 426.61, total 226.60, tax 12.83, service None: -200.01 unexplained"
+receipt758,total,items_vs_total,low,"items add up to 404.20, total 204.20, tax 11.56, service 0.00: -200.00 unexplained"
+receipt817,address,reading_spelling,low,zero-shot model: 'LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES'
+receipt817,company,reading_spelling,low,zero-shot model: 'NSK TRADE CITY-SELAYANG (626470-P)'
+receipt820,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity -1
+receipt820,line_items[5],item_quantity_not_positive,low,WF-F.EGG.V: quantity -13
+receipt824,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity -1
+receipt824,line_items[2],item_quantity_not_positive,low,O.C JUMBO: quantity 0
+receipt824,line_items[3],item_quantity_not_positive,low,BONZ SAVER: quantity -6
+receipt828,line_items[6],item_quantity_not_positive,low,BUN-SBILIS: quantity -1
+receipt830,line_items[5],item_quantity_not_positive,low,WF-F.EGG.V: quantity -11
+receipt831,line_items[1],item_quantity_not_positive,low,CR-CORN: quantity -25
+receipt833,line_items[0],item_quantity_not_positive,low,O.C. WHITE: quantity 0
+receipt833,line_items[5],item_quantity_not_positive,low,SQ-CHOCMLT: quantity -7
+receipt834,line_items[2],item_quantity_not_positive,low,CR-CHOCLT: quantity -2
+receipt835,line_items[3],item_quantity_not_positive,low,CR-B'SCOTCH: quantity -1
+receipt836,line_items[2],item_quantity_not_positive,low,CR-VANILLA: quantity -8
+receipt838,line_items[2],item_quantity_not_positive,low,O.C JUMBO: quantity 0
+receipt844,line_items[3],item_quantity_not_positive,low,CR-VANILLA: quantity -7
+receipt845,line_items[5],item_quantity_not_positive,low,BUN-SBILIS: quantity -6
+receipt847,line_items[1],item_quantity_not_positive,low,WHOLEMEAL: quantity -1
+receipt877,address,reading_spelling,low,zero-shot model: 'Jln Metro Perdana Barat 1 Taman Usahawan Kepong 52100 KL'
+receipt936,total,items_vs_total,low,"items add up to 18.00, total 16.20, tax 0.00, service None: -1.80 unexplained"
+receipt956,address,reading_spelling,low,"zero-shot model: 'No 4, Jalan Permas 10/5. Baru Baru Permas Jaya, 81750 Johor Bahru, Johor.'"
